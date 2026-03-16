@@ -1,0 +1,1331 @@
+{ "pid": 54148, "tid": 34359738368, "ph": "M", "name": "thread_name", "args": { "name": "ReadEntireBinlogFromIpcAsync" } },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813576735, "dur": 15675, "ph": "X", "name": "WaitForConnectionAsync", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813592412, "dur": 30204076, "ph": "X", "name": "UpdateFromStreamAsync", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813592418, "dur": 89, "ph": "X", "name": "ReadAsync 0", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813592510, "dur": 756, "ph": "X", "name": "ReadAsync 4", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813593270, "dur": 60, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813593331, "dur": 12, "ph": "X", "name": "ProcessMessages 47", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813593343, "dur": 2268, "ph": "X", "name": "ReadAsync 47", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813595616, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813595618, "dur": 40, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813595661, "dur": 2, "ph": "X", "name": "ProcessMessages 2272", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813595664, "dur": 31, "ph": "X", "name": "ReadAsync 2272", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813595698, "dur": 1, "ph": "X", "name": "ProcessMessages 678", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813595700, "dur": 24, "ph": "X", "name": "ReadAsync 678", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813595727, "dur": 17, "ph": "X", "name": "ReadAsync 810", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813595746, "dur": 158, "ph": "X", "name": "ReadAsync 720", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813595907, "dur": 1, "ph": "X", "name": "ProcessMessages 344", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813595909, "dur": 36, "ph": "X", "name": "ReadAsync 344", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813595946, "dur": 1, "ph": "X", "name": "ProcessMessages 2569", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813595948, "dur": 58, "ph": "X", "name": "ReadAsync 2569", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596008, "dur": 25, "ph": "X", "name": "ReadAsync 303", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596034, "dur": 1, "ph": "X", "name": "ProcessMessages 1776", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596035, "dur": 13, "ph": "X", "name": "ReadAsync 1776", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596051, "dur": 12, "ph": "X", "name": "ReadAsync 195", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596065, "dur": 13, "ph": "X", "name": "ReadAsync 294", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596081, "dur": 16, "ph": "X", "name": "ReadAsync 385", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596099, "dur": 19, "ph": "X", "name": "ReadAsync 307", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596121, "dur": 40, "ph": "X", "name": "ReadAsync 49", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596163, "dur": 18, "ph": "X", "name": "ReadAsync 435", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596185, "dur": 19, "ph": "X", "name": "ReadAsync 290", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596206, "dur": 1, "ph": "X", "name": "ProcessMessages 471", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596208, "dur": 17, "ph": "X", "name": "ReadAsync 471", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596227, "dur": 137, "ph": "X", "name": "ReadAsync 425", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596366, "dur": 29, "ph": "X", "name": "ReadAsync 410", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596397, "dur": 2, "ph": "X", "name": "ProcessMessages 3142", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596400, "dur": 14, "ph": "X", "name": "ReadAsync 3142", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596417, "dur": 13, "ph": "X", "name": "ReadAsync 597", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596433, "dur": 15, "ph": "X", "name": "ReadAsync 355", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596450, "dur": 13, "ph": "X", "name": "ReadAsync 226", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596466, "dur": 17, "ph": "X", "name": "ReadAsync 344", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596485, "dur": 12, "ph": "X", "name": "ReadAsync 533", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596498, "dur": 15, "ph": "X", "name": "ReadAsync 336", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596515, "dur": 145, "ph": "X", "name": "ReadAsync 479", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596661, "dur": 2, "ph": "X", "name": "ProcessMessages 3275", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596663, "dur": 15, "ph": "X", "name": "ReadAsync 3275", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596681, "dur": 14, "ph": "X", "name": "ReadAsync 445", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596697, "dur": 1, "ph": "X", "name": "ProcessMessages 485", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596699, "dur": 17, "ph": "X", "name": "ReadAsync 485", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596718, "dur": 13, "ph": "X", "name": "ReadAsync 568", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596734, "dur": 14, "ph": "X", "name": "ReadAsync 452", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596749, "dur": 11, "ph": "X", "name": "ReadAsync 346", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596762, "dur": 13, "ph": "X", "name": "ReadAsync 110", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596777, "dur": 17, "ph": "X", "name": "ReadAsync 548", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596795, "dur": 12, "ph": "X", "name": "ReadAsync 489", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596809, "dur": 14, "ph": "X", "name": "ReadAsync 388", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596825, "dur": 12, "ph": "X", "name": "ReadAsync 365", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596838, "dur": 11, "ph": "X", "name": "ReadAsync 339", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596857, "dur": 11, "ph": "X", "name": "ReadAsync 339", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596870, "dur": 13, "ph": "X", "name": "ReadAsync 342", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596885, "dur": 11, "ph": "X", "name": "ReadAsync 365", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596898, "dur": 25, "ph": "X", "name": "ReadAsync 438", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596924, "dur": 12, "ph": "X", "name": "ReadAsync 550", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596938, "dur": 13, "ph": "X", "name": "ReadAsync 367", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596953, "dur": 11, "ph": "X", "name": "ReadAsync 363", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596965, "dur": 1, "ph": "X", "name": "ProcessMessages 341", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596967, "dur": 12, "ph": "X", "name": "ReadAsync 341", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596981, "dur": 13, "ph": "X", "name": "ReadAsync 382", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813596995, "dur": 14, "ph": "X", "name": "ReadAsync 418", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597011, "dur": 48, "ph": "X", "name": "ReadAsync 473", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597061, "dur": 13, "ph": "X", "name": "ReadAsync 597", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597076, "dur": 16, "ph": "X", "name": "ReadAsync 470", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597093, "dur": 1, "ph": "X", "name": "ProcessMessages 341", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597094, "dur": 11, "ph": "X", "name": "ReadAsync 341", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597107, "dur": 16, "ph": "X", "name": "ReadAsync 381", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597125, "dur": 16, "ph": "X", "name": "ReadAsync 378", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597142, "dur": 12, "ph": "X", "name": "ReadAsync 422", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597156, "dur": 12, "ph": "X", "name": "ReadAsync 390", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597170, "dur": 11, "ph": "X", "name": "ReadAsync 374", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597182, "dur": 13, "ph": "X", "name": "ReadAsync 333", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597197, "dur": 13, "ph": "X", "name": "ReadAsync 449", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597211, "dur": 12, "ph": "X", "name": "ReadAsync 338", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597225, "dur": 20, "ph": "X", "name": "ReadAsync 343", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597247, "dur": 12, "ph": "X", "name": "ReadAsync 468", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597261, "dur": 12, "ph": "X", "name": "ReadAsync 353", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597274, "dur": 12, "ph": "X", "name": "ReadAsync 303", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597288, "dur": 12, "ph": "X", "name": "ReadAsync 311", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597302, "dur": 15, "ph": "X", "name": "ReadAsync 458", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597318, "dur": 21, "ph": "X", "name": "ReadAsync 578", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597341, "dur": 12, "ph": "X", "name": "ReadAsync 374", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597354, "dur": 13, "ph": "X", "name": "ReadAsync 348", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597369, "dur": 18, "ph": "X", "name": "ReadAsync 445", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597389, "dur": 20, "ph": "X", "name": "ReadAsync 360", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597410, "dur": 1, "ph": "X", "name": "ProcessMessages 521", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597411, "dur": 12, "ph": "X", "name": "ReadAsync 521", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597425, "dur": 11, "ph": "X", "name": "ReadAsync 482", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597438, "dur": 13, "ph": "X", "name": "ReadAsync 298", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597452, "dur": 11, "ph": "X", "name": "ReadAsync 322", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597465, "dur": 7, "ph": "X", "name": "ReadAsync 340", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597474, "dur": 11, "ph": "X", "name": "ReadAsync 308", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597486, "dur": 12, "ph": "X", "name": "ReadAsync 150", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597501, "dur": 13, "ph": "X", "name": "ReadAsync 353", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597516, "dur": 13, "ph": "X", "name": "ReadAsync 427", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597531, "dur": 12, "ph": "X", "name": "ReadAsync 164", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597544, "dur": 18, "ph": "X", "name": "ReadAsync 345", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597564, "dur": 10, "ph": "X", "name": "ReadAsync 605", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597576, "dur": 13, "ph": "X", "name": "ReadAsync 58", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597590, "dur": 16, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597608, "dur": 14, "ph": "X", "name": "ReadAsync 536", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597624, "dur": 12, "ph": "X", "name": "ReadAsync 379", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597637, "dur": 12, "ph": "X", "name": "ReadAsync 316", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597652, "dur": 11, "ph": "X", "name": "ReadAsync 353", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597665, "dur": 11, "ph": "X", "name": "ReadAsync 327", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597678, "dur": 19, "ph": "X", "name": "ReadAsync 331", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597698, "dur": 11, "ph": "X", "name": "ReadAsync 371", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597711, "dur": 12, "ph": "X", "name": "ReadAsync 197", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597725, "dur": 45, "ph": "X", "name": "ReadAsync 282", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597771, "dur": 1, "ph": "X", "name": "ProcessMessages 1141", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597773, "dur": 12, "ph": "X", "name": "ReadAsync 1141", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597787, "dur": 15, "ph": "X", "name": "ReadAsync 408", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597803, "dur": 13, "ph": "X", "name": "ReadAsync 349", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597818, "dur": 18, "ph": "X", "name": "ReadAsync 356", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597837, "dur": 16, "ph": "X", "name": "ReadAsync 290", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597855, "dur": 46, "ph": "X", "name": "ReadAsync 508", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597903, "dur": 12, "ph": "X", "name": "ReadAsync 1221", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597917, "dur": 12, "ph": "X", "name": "ReadAsync 284", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597930, "dur": 50, "ph": "X", "name": "ReadAsync 305", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597983, "dur": 11, "ph": "X", "name": "ReadAsync 905", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813597995, "dur": 12, "ph": "X", "name": "ReadAsync 51", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813598008, "dur": 11, "ph": "X", "name": "ReadAsync 278", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813598022, "dur": 18, "ph": "X", "name": "ReadAsync 288", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813598041, "dur": 10, "ph": "X", "name": "ReadAsync 532", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813598053, "dur": 10, "ph": "X", "name": "ReadAsync 201", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813598065, "dur": 11, "ph": "X", "name": "ReadAsync 100", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813598078, "dur": 6559, "ph": "X", "name": "ReadAsync 189", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813604642, "dur": 149, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813604794, "dur": 1, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813604796, "dur": 549, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813605348, "dur": 17, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813605366, "dur": 2, "ph": "X", "name": "ProcessMessages 108", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813605369, "dur": 41, "ph": "X", "name": "ReadAsync 108", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813605412, "dur": 128, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813605544, "dur": 2, "ph": "X", "name": "ProcessMessages 48", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813605547, "dur": 35, "ph": "X", "name": "ReadAsync 48", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813605585, "dur": 3, "ph": "X", "name": "ProcessMessages 160", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813605590, "dur": 254, "ph": "X", "name": "ReadAsync 160", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813605848, "dur": 25, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813605876, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813605878, "dur": 899, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813606781, "dur": 27, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813606812, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813606814, "dur": 289, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813607109, "dur": 24, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813607135, "dur": 544, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813607684, "dur": 28, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813607715, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813607717, "dur": 433, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813608154, "dur": 35, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813608193, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813608194, "dur": 509, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813608707, "dur": 21, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813608732, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813608735, "dur": 599, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813609339, "dur": 27, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813609369, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813609372, "dur": 669, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813610045, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813610047, "dur": 32, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813610083, "dur": 2, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813610086, "dur": 99, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813610190, "dur": 21, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813610213, "dur": 233, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813610448, "dur": 25, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813610475, "dur": 1, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813610477, "dur": 225, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813610706, "dur": 20, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813610728, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813610729, "dur": 122, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813610854, "dur": 17, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813610874, "dur": 554, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813611432, "dur": 131, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813611567, "dur": 9, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813611578, "dur": 56, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813611637, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813611639, "dur": 20, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813611661, "dur": 15, "ph": "X", "name": "ProcessMessages 74", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813611678, "dur": 14, "ph": "X", "name": "ReadAsync 74", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813611694, "dur": 5, "ph": "X", "name": "ProcessMessages 46", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813611701, "dur": 558, "ph": "X", "name": "ReadAsync 46", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813612263, "dur": 45, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813612310, "dur": 4, "ph": "X", "name": "ProcessMessages 74", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813612315, "dur": 210, "ph": "X", "name": "ReadAsync 74", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813612529, "dur": 187, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813612719, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813612722, "dur": 130, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813612856, "dur": 18, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813612875, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813612879, "dur": 101, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813612984, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813612985, "dur": 17, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813613004, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813613006, "dur": 114, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813613125, "dur": 14, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813613141, "dur": 13, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813613154, "dur": 2, "ph": "X", "name": "ProcessMessages 46", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813613158, "dur": 121, "ph": "X", "name": "ReadAsync 46", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813613283, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813613284, "dur": 21, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813613308, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813613310, "dur": 213, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813613526, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813613528, "dur": 19, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813613549, "dur": 8, "ph": "X", "name": "ProcessMessages 80", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813613558, "dur": 35, "ph": "X", "name": "ReadAsync 80", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813613595, "dur": 15, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813613612, "dur": 162, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813613778, "dur": 21, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813613801, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813613803, "dur": 170, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813613977, "dur": 14, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813613994, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813613999, "dur": 152, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813614154, "dur": 58, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813614214, "dur": 1, "ph": "X", "name": "ProcessMessages 28", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813614216, "dur": 126, "ph": "X", "name": "ReadAsync 28", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813614347, "dur": 125, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813614475, "dur": 8, "ph": "X", "name": "ProcessMessages 126", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813614485, "dur": 41, "ph": "X", "name": "ReadAsync 126", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813614527, "dur": 1, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813614529, "dur": 19, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813614551, "dur": 3, "ph": "X", "name": "ProcessMessages 46", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813614555, "dur": 48, "ph": "X", "name": "ReadAsync 46", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813614606, "dur": 35, "ph": "X", "name": "ReadAsync 40", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813614645, "dur": 25, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813614672, "dur": 6, "ph": "X", "name": "ProcessMessages 80", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813614679, "dur": 29, "ph": "X", "name": "ReadAsync 80", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813614710, "dur": 155, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813614869, "dur": 19, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813614889, "dur": 1, "ph": "X", "name": "ProcessMessages 28", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813614891, "dur": 37, "ph": "X", "name": "ReadAsync 28", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813614931, "dur": 22, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813614955, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813614957, "dur": 62, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813615021, "dur": 27, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813615049, "dur": 3, "ph": "X", "name": "ProcessMessages 75", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813615053, "dur": 11, "ph": "X", "name": "ReadAsync 75", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813615064, "dur": 3, "ph": "X", "name": "ProcessMessages 51", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813615068, "dur": 34, "ph": "X", "name": "ReadAsync 51", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813615105, "dur": 20, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813615129, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813615132, "dur": 46, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813615182, "dur": 22, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813615206, "dur": 1, "ph": "X", "name": "ProcessMessages 28", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813615207, "dur": 218, "ph": "X", "name": "ReadAsync 28", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813615429, "dur": 19, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813615451, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813615453, "dur": 700, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813616157, "dur": 27, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813616187, "dur": 4, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813616193, "dur": 18, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813616213, "dur": 3103, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813619321, "dur": 19, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813619342, "dur": 4, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813619347, "dur": 34, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813619383, "dur": 13, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813619399, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813619401, "dur": 16954, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813636362, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813636365, "dur": 30, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813636399, "dur": 8, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813636408, "dur": 15, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813636425, "dur": 3426, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813639856, "dur": 115, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813639972, "dur": 4, "ph": "X", "name": "ProcessMessages 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813639977, "dur": 340, "ph": "X", "name": "ReadAsync 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813640323, "dur": 52, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813640389, "dur": 19, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813640412, "dur": 14, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813640427, "dur": 5074, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813645515, "dur": 3, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813645522, "dur": 147, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813645671, "dur": 4, "ph": "X", "name": "ProcessMessages 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813645675, "dur": 8506, "ph": "X", "name": "ReadAsync 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813654186, "dur": 13, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813654201, "dur": 4, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813654205, "dur": 27, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813654234, "dur": 35, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813654272, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813654274, "dur": 809, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813655085, "dur": 64, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813655151, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813655155, "dur": 73, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813655230, "dur": 9522, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813664767, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813664769, "dur": 14, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813664784, "dur": 8, "ph": "X", "name": "ProcessMessages 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813664793, "dur": 690, "ph": "X", "name": "ReadAsync 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813665487, "dur": 11, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813665500, "dur": 3, "ph": "X", "name": "ProcessMessages 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813665504, "dur": 723, "ph": "X", "name": "ReadAsync 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813666232, "dur": 27, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813666260, "dur": 3, "ph": "X", "name": "ProcessMessages 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813666264, "dur": 740, "ph": "X", "name": "ReadAsync 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813667009, "dur": 22, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813667033, "dur": 3, "ph": "X", "name": "ProcessMessages 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813667038, "dur": 456, "ph": "X", "name": "ReadAsync 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813667498, "dur": 18, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813667518, "dur": 2, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813667521, "dur": 235, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813667770, "dur": 3, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813667777, "dur": 56, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813667840, "dur": 4, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813667847, "dur": 2639, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813670490, "dur": 62, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813670555, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813670559, "dur": 13, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813670574, "dur": 1437, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813672024, "dur": 3, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813672031, "dur": 60, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813672102, "dur": 3, "ph": "X", "name": "ProcessMessages 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813672106, "dur": 356, "ph": "X", "name": "ReadAsync 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813672467, "dur": 33, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813672502, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813672506, "dur": 41, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813672549, "dur": 1, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813672551, "dur": 5241, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813677796, "dur": 11, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813677808, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813677812, "dur": 54, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813677872, "dur": 2, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813677875, "dur": 16, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813677892, "dur": 1145, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813679042, "dur": 20, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813679066, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813679070, "dur": 80, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813679152, "dur": 13, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813679167, "dur": 1497, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813680668, "dur": 28, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813680701, "dur": 12, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813680715, "dur": 16, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813680733, "dur": 835, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813681571, "dur": 18, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813681592, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813681596, "dur": 32, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813681629, "dur": 13, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813681645, "dur": 8009, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813689659, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813689661, "dur": 17, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813689679, "dur": 5, "ph": "X", "name": "ProcessMessages 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813689685, "dur": 11343, "ph": "X", "name": "ReadAsync 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813701033, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813701034, "dur": 14, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813701049, "dur": 5, "ph": "X", "name": "ProcessMessages 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813701055, "dur": 929, "ph": "X", "name": "ReadAsync 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813701988, "dur": 13, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813702002, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813702006, "dur": 11, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813702020, "dur": 871, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813702895, "dur": 13, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813702909, "dur": 3, "ph": "X", "name": "ProcessMessages 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813702913, "dur": 2000, "ph": "X", "name": "ReadAsync 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813704917, "dur": 12, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813704930, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813704933, "dur": 60, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813704998, "dur": 11, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813705011, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813705012, "dur": 300, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813705315, "dur": 23, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813705339, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813705343, "dur": 32, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813705380, "dur": 9, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813705391, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813705393, "dur": 2048, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813707444, "dur": 17, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813707464, "dur": 4, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813707469, "dur": 30, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813707501, "dur": 15, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813707519, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813707521, "dur": 333, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813707858, "dur": 22, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813707883, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813707887, "dur": 206, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813708098, "dur": 21, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813708122, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813708123, "dur": 933, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813709060, "dur": 25, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813709088, "dur": 6, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813709095, "dur": 134, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813709231, "dur": 14, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813709247, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813709249, "dur": 1605, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813710858, "dur": 24, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813710885, "dur": 4, "ph": "X", "name": "ProcessMessages 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813710890, "dur": 1473, "ph": "X", "name": "ReadAsync 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813712366, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813712369, "dur": 22, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813712394, "dur": 4, "ph": "X", "name": "ProcessMessages 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813712399, "dur": 265, "ph": "X", "name": "ReadAsync 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813712669, "dur": 15, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813712686, "dur": 2, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813712688, "dur": 30, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813712720, "dur": 11, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813712734, "dur": 3425, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813716164, "dur": 27, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813716194, "dur": 4, "ph": "X", "name": "ProcessMessages 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813716199, "dur": 325, "ph": "X", "name": "ReadAsync 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813716529, "dur": 142, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813716672, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813716675, "dur": 16, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813716693, "dur": 340, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813717038, "dur": 20, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813717061, "dur": 3, "ph": "X", "name": "ProcessMessages 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813717065, "dur": 2799, "ph": "X", "name": "ReadAsync 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813719870, "dur": 11, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813719881, "dur": 4, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813719886, "dur": 30, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813719918, "dur": 14, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813719935, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813719937, "dur": 621, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813720561, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813720563, "dur": 17, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813720583, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813720587, "dur": 41, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813720630, "dur": 11, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813720643, "dur": 339, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813720987, "dur": 17, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813721006, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813721010, "dur": 49, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813721061, "dur": 12, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813721075, "dur": 464, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813721541, "dur": 19, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813721562, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813721566, "dur": 37, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813721605, "dur": 12, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813721619, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813721621, "dur": 468, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813722092, "dur": 14, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813722107, "dur": 2, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813722110, "dur": 57, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813722170, "dur": 17, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813722189, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813722191, "dur": 255, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813722448, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813722450, "dur": 14, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813722465, "dur": 2, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813722468, "dur": 51, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813722520, "dur": 10, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813722533, "dur": 544, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813723080, "dur": 15, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813723097, "dur": 4, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813723102, "dur": 72, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813723176, "dur": 14, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813723192, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813723194, "dur": 252, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813723448, "dur": 13, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813723463, "dur": 2, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813723466, "dur": 133, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813723603, "dur": 15, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813723621, "dur": 319, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813723944, "dur": 17, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813723964, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813723968, "dur": 45, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813724016, "dur": 11, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813724027, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813724029, "dur": 565, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813724598, "dur": 17, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813724618, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813724622, "dur": 27, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813724652, "dur": 14, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813724667, "dur": 353, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813725024, "dur": 14, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813725040, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813725043, "dur": 130, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813725177, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813725182, "dur": 21, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813725205, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813725207, "dur": 267, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813725478, "dur": 20, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813725501, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813725504, "dur": 83, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813725589, "dur": 10, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813725601, "dur": 306, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813725912, "dur": 19, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813725934, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813725938, "dur": 29, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813725969, "dur": 14, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813725985, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813725987, "dur": 330, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813726321, "dur": 15, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813726338, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813726342, "dur": 38, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813726384, "dur": 17, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813726403, "dur": 504, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813726911, "dur": 14, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813726927, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813726930, "dur": 68, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813727000, "dur": 11, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813727014, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813727016, "dur": 405, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813727425, "dur": 14, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813727439, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813727443, "dur": 64, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813727510, "dur": 13, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813727525, "dur": 255, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813727784, "dur": 12, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813727797, "dur": 4, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813727802, "dur": 35, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813727838, "dur": 10, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813727853, "dur": 6757, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813734615, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813734617, "dur": 23, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813734643, "dur": 6, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813734650, "dur": 31, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813734683, "dur": 1, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813734685, "dur": 496, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813735185, "dur": 12, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813735199, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813735202, "dur": 12, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813735216, "dur": 1, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813735218, "dur": 878, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813736101, "dur": 18, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813736121, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813736125, "dur": 65, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813736194, "dur": 13, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813736209, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813736211, "dur": 758, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813736974, "dur": 20, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813736995, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813737000, "dur": 41, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813737045, "dur": 15, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813737063, "dur": 539, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813737606, "dur": 18, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813737626, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813737630, "dur": 38, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813737673, "dur": 15, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813737690, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813737692, "dur": 1188, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813738885, "dur": 53, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813738951, "dur": 4, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813738956, "dur": 15, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813738973, "dur": 450, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813739428, "dur": 17, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813739446, "dur": 2, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813739449, "dur": 42, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813739493, "dur": 11, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813739506, "dur": 1397, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813740906, "dur": 15, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813740922, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813740926, "dur": 51, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813740980, "dur": 22, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813741006, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813741008, "dur": 914, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813741925, "dur": 19, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813741947, "dur": 4, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813741953, "dur": 37, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813741992, "dur": 8, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813742001, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813742002, "dur": 1041, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813743046, "dur": 47, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813743105, "dur": 10, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813743116, "dur": 9, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813743127, "dur": 660, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813743791, "dur": 18, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813743812, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813743817, "dur": 21, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813743839, "dur": 12, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813743854, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813743856, "dur": 300, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813744158, "dur": 12, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813744171, "dur": 9, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813744181, "dur": 50, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813744235, "dur": 13, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813744250, "dur": 439, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813744693, "dur": 29, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813744724, "dur": 2, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813744727, "dur": 66, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813744798, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813744801, "dur": 44, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813744848, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813744853, "dur": 324, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813745181, "dur": 11, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813745192, "dur": 3, "ph": "X", "name": "ProcessMessages 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813745196, "dur": 304, "ph": "X", "name": "ReadAsync 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813745502, "dur": 17, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813745521, "dur": 4, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813745527, "dur": 43, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813745571, "dur": 13, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813745587, "dur": 309, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813745900, "dur": 14, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813745916, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813745920, "dur": 43, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813745966, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813745968, "dur": 15, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813745986, "dur": 300, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813746289, "dur": 12, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813746302, "dur": 2, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813746305, "dur": 54, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813746363, "dur": 16, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813746383, "dur": 276, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813746663, "dur": 15, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813746679, "dur": 2, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813746682, "dur": 129, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813746814, "dur": 11, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813746827, "dur": 281, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813747111, "dur": 15, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813747127, "dur": 8, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813747136, "dur": 32, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813747170, "dur": 15, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813747187, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813747189, "dur": 380, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813747573, "dur": 10, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813747584, "dur": 2, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813747587, "dur": 48, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813747639, "dur": 18, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813747660, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813747662, "dur": 289, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813747954, "dur": 12, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813747967, "dur": 1, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813747969, "dur": 43, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813748017, "dur": 16, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813748035, "dur": 375, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813748414, "dur": 16, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813748431, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813748434, "dur": 47, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813748483, "dur": 12, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813748498, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813748500, "dur": 1020, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813749525, "dur": 16, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813749542, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813749546, "dur": 105, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813749656, "dur": 17, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813749676, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813749678, "dur": 301, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813749982, "dur": 20, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813750004, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813750007, "dur": 35, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813750044, "dur": 13, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813750059, "dur": 303, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813750364, "dur": 11, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813750376, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813750379, "dur": 33, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813750415, "dur": 14, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813750432, "dur": 1123, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813751558, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813751560, "dur": 26, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813751589, "dur": 5, "ph": "X", "name": "ProcessMessages 80", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813751596, "dur": 45, "ph": "X", "name": "ReadAsync 80", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813751642, "dur": 29, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813751673, "dur": 7, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813751682, "dur": 331, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813752017, "dur": 28, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813752049, "dur": 7, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813752057, "dur": 60, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813752120, "dur": 18, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813752139, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813752141, "dur": 794, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813752939, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813752941, "dur": 13, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813752955, "dur": 4, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813752960, "dur": 168, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813753132, "dur": 16, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813753148, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813753150, "dur": 291, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813753445, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813753447, "dur": 38, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813753489, "dur": 7, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813753498, "dur": 112, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813753615, "dur": 75, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813753694, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813753697, "dur": 623, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813754325, "dur": 27, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813754353, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813754359, "dur": 53, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813754417, "dur": 84, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813754504, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813754506, "dur": 699, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813755210, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813755212, "dur": 132, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813755348, "dur": 5, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813755353, "dur": 17, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813755373, "dur": 2030, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813757409, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813757411, "dur": 28, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813757441, "dur": 8, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813757449, "dur": 22, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813757473, "dur": 130, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813757608, "dur": 2, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813757611, "dur": 550, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813758166, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813758168, "dur": 40, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813758213, "dur": 8, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813758222, "dur": 396, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813758623, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813758625, "dur": 42, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813758670, "dur": 7, "ph": "X", "name": "ProcessMessages 74", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813758679, "dur": 485, "ph": "X", "name": "ReadAsync 74", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813759168, "dur": 2, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813759171, "dur": 15, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813759188, "dur": 5, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813759194, "dur": 19, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813759218, "dur": 220, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813759442, "dur": 2, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813759445, "dur": 1383, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813760837, "dur": 2, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813760840, "dur": 56, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813760901, "dur": 9, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813760911, "dur": 71, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813760987, "dur": 52, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813761044, "dur": 9, "ph": "X", "name": "ProcessMessages 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813761054, "dur": 50, "ph": "X", "name": "ReadAsync 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813761108, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813761110, "dur": 17, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813761128, "dur": 5, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813761134, "dur": 35, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813761177, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813761179, "dur": 37, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813761218, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813761220, "dur": 44, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813761268, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813761270, "dur": 69, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813761343, "dur": 6, "ph": "X", "name": "ProcessMessages 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813761351, "dur": 89, "ph": "X", "name": "ReadAsync 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813761445, "dur": 17, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813761463, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813761467, "dur": 356, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813761828, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813761830, "dur": 42, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813761877, "dur": 8, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813761886, "dur": 41, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813761930, "dur": 3, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813761935, "dur": 43, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813761981, "dur": 6, "ph": "X", "name": "ProcessMessages 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813761988, "dur": 51, "ph": "X", "name": "ReadAsync 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813762044, "dur": 31, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813762078, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813762081, "dur": 1158, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813763245, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813763248, "dur": 17, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813763266, "dur": 9, "ph": "X", "name": "ProcessMessages 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813763276, "dur": 723, "ph": "X", "name": "ReadAsync 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813764004, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813764006, "dur": 31, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813764040, "dur": 6, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813764047, "dur": 221, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813764273, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813764275, "dur": 34, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813764312, "dur": 7, "ph": "X", "name": "ProcessMessages 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813764321, "dur": 228, "ph": "X", "name": "ReadAsync 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813764554, "dur": 2, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813764557, "dur": 69, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813764630, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813764633, "dur": 31, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813764667, "dur": 4, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813764672, "dur": 50, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813764725, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813764727, "dur": 26, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813764756, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813764758, "dur": 4176, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813768941, "dur": 2, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813768945, "dur": 229, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813769180, "dur": 20, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813769201, "dur": 150, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813769355, "dur": 2, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813769358, "dur": 530, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813769893, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813769895, "dur": 41, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813769939, "dur": 6, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813769947, "dur": 66, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813770018, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813770020, "dur": 16, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813770037, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813770039, "dur": 4187, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813774237, "dur": 2, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813774241, "dur": 27, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813774269, "dur": 13, "ph": "X", "name": "ProcessMessages 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813774284, "dur": 386, "ph": "X", "name": "ReadAsync 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813774675, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813774677, "dur": 37, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813774718, "dur": 6, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813774724, "dur": 286, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813775015, "dur": 2, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813775018, "dur": 314, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813775336, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813775338, "dur": 33, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813775374, "dur": 4, "ph": "X", "name": "ProcessMessages 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813775380, "dur": 557, "ph": "X", "name": "ReadAsync 54", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813775942, "dur": 19, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813775962, "dur": 7, "ph": "X", "name": "ProcessMessages 120", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813775970, "dur": 152, "ph": "X", "name": "ReadAsync 120", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813776128, "dur": 19, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813776148, "dur": 4, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813776153, "dur": 37, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813776193, "dur": 1, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813776197, "dur": 584, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813776785, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813776786, "dur": 135, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813776925, "dur": 4, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813776930, "dur": 27, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813776960, "dur": 1, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813776962, "dur": 205, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813777172, "dur": 17, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813777191, "dur": 5, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813777197, "dur": 120, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813777323, "dur": 3, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813777328, "dur": 49, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813777380, "dur": 7, "ph": "X", "name": "ProcessMessages 46", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813777389, "dur": 52, "ph": "X", "name": "ReadAsync 46", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813777446, "dur": 19, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813777466, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813777468, "dur": 556, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813778027, "dur": 26, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813778056, "dur": 4, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813778061, "dur": 28, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813778092, "dur": 4, "ph": "X", "name": "ProcessMessages 66", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813778097, "dur": 38, "ph": "X", "name": "ReadAsync 66", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813778139, "dur": 15, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813778155, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813778158, "dur": 506, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813778668, "dur": 26, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813778695, "dur": 4, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813778700, "dur": 29, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813778732, "dur": 2, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813778735, "dur": 683, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813779423, "dur": 23, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813779448, "dur": 4, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813779453, "dur": 123, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813779580, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813779582, "dur": 29, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813779615, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813779617, "dur": 191, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813779811, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813779813, "dur": 16, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813779830, "dur": 5, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813779836, "dur": 36, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813779877, "dur": 27, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813779906, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813779909, "dur": 416, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813780330, "dur": 20, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813780350, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813780355, "dur": 29, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813780386, "dur": 17, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813780406, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813780408, "dur": 1023, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813781436, "dur": 25, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813781464, "dur": 6, "ph": "X", "name": "ProcessMessages 80", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813781471, "dur": 19, "ph": "X", "name": "ReadAsync 80", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813781493, "dur": 1, "ph": "X", "name": "ProcessMessages 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813781495, "dur": 420, "ph": "X", "name": "ReadAsync 20", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813781920, "dur": 26, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813781949, "dur": 8, "ph": "X", "name": "ProcessMessages 80", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813781958, "dur": 225, "ph": "X", "name": "ReadAsync 80", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813782189, "dur": 32, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813782223, "dur": 4, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813782228, "dur": 441, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813782674, "dur": 28, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813782705, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813782709, "dur": 780, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813783495, "dur": 27, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813783525, "dur": 4, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813783529, "dur": 74, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813783607, "dur": 17, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813783625, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813783629, "dur": 352, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813783986, "dur": 26, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813784016, "dur": 5, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813784022, "dur": 918, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813784946, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813784948, "dur": 38, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813784989, "dur": 7, "ph": "X", "name": "ProcessMessages 92", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813784998, "dur": 28, "ph": "X", "name": "ReadAsync 92", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813785028, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813785032, "dur": 97, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813785133, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813785135, "dur": 37, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813785175, "dur": 3, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813785180, "dur": 142, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813785327, "dur": 20, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813785348, "dur": 5, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813785355, "dur": 462, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813785822, "dur": 33, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813785857, "dur": 5, "ph": "X", "name": "ProcessMessages 80", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813785864, "dur": 4142, "ph": "X", "name": "ReadAsync 80", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813790013, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813790016, "dur": 30, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813790051, "dur": 13, "ph": "X", "name": "ProcessMessages 80", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813790065, "dur": 26, "ph": "X", "name": "ReadAsync 80", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813790092, "dur": 4, "ph": "X", "name": "ProcessMessages 46", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813790097, "dur": 166, "ph": "X", "name": "ReadAsync 46", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813790268, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813790270, "dur": 32, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813790304, "dur": 5, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813790313, "dur": 34, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813790348, "dur": 2, "ph": "X", "name": "ProcessMessages 46", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813790352, "dur": 70, "ph": "X", "name": "ReadAsync 46", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813790424, "dur": 31, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813790458, "dur": 5, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813790464, "dur": 97, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813790565, "dur": 32, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813790601, "dur": 7, "ph": "X", "name": "ProcessMessages 80", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813790610, "dur": 162, "ph": "X", "name": "ReadAsync 80", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813790776, "dur": 28, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813790807, "dur": 4, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813790812, "dur": 59, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813790876, "dur": 22, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813790900, "dur": 5, "ph": "X", "name": "ProcessMessages 80", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813790906, "dur": 23, "ph": "X", "name": "ReadAsync 80", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813790931, "dur": 3, "ph": "X", "name": "ProcessMessages 46", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813790935, "dur": 5067, "ph": "X", "name": "ReadAsync 46", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813796010, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813796012, "dur": 16, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813796029, "dur": 6, "ph": "X", "name": "ProcessMessages 524", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813796036, "dur": 4043, "ph": "X", "name": "ReadAsync 524", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813800084, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813800086, "dur": 14, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813800101, "dur": 5, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813800107, "dur": 1827, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813801938, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813801942, "dur": 35, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813801989, "dur": 1, "ph": "X", "name": "ProcessMessages 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813801992, "dur": 920, "ph": "X", "name": "ReadAsync 8", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813802923, "dur": 3, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813802930, "dur": 50, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813802991, "dur": 9, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813803001, "dur": 13467, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813816473, "dur": 79, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813816553, "dur": 4, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651813816559, "dur": 29958479, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651843775049, "dur": 2, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651843775052, "dur": 128, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651843775183, "dur": 140, "ph": "X", "name": "ProcessMessages 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651843775332, "dur": 15206, "ph": "X", "name": "ReadAsync 34", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651843790543, "dur": 1, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651843790545, "dur": 32, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651843790581, "dur": 7, "ph": "X", "name": "ProcessMessages 50", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651843790589, "dur": 991, "ph": "X", "name": "ReadAsync 50", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651843791592, "dur": 6, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651843791599, "dur": 37, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651843791639, "dur": 1, "ph": "X", "name": "ProcessMessages 13", "args": {} },
+{ "pid": 54148, "tid": 34359738368, "ts": 1764651843791641, "dur": 4840, "ph": "X", "name": "ReadAsync 13", "args": {} },
+{ "pid": 54148, "tid": 494, "ts": 1764651843797037, "dur": 688, "ph": "X", "name": "ReadEntireBinlogFromIpcAsync", "args": {} },
+{ "pid": 54148, "tid": 30064771072, "ph": "M", "name": "thread_name", "args": { "name": "BuildAsync" } },
+{ "pid": 54148, "tid": 30064771072, "ts": 1764651813572028, "dur": 30224494, "ph": "X", "name": "RunBackend", "args": {} },
+{ "pid": 54148, "tid": 30064771072, "ts": 1764651813572090, "dur": 4588, "ph": "X", "name": "BackendProgram.Start", "args": {} },
+{ "pid": 54148, "tid": 30064771072, "ts": 1764651843796525, "dur": 5, "ph": "X", "name": "await WaitForAndApplyScriptUpdaters", "args": {} },
+{ "pid": 54148, "tid": 494, "ts": 1764651843797726, "dur": 7, "ph": "X", "name": "BuildAsync", "args": {} },
+{ "pid": 54148, "tid": 1, "ph": "M", "name": "thread_name", "args": { "name": "" } },
+{ "pid": 54148, "tid": 1, "ts": 1764651813554016, "dur": 900, "ph": "X", "name": "<Add>b__0", "args": {} },
+{ "pid": 54148, "tid": 1, "ts": 1764651813554920, "dur": 16522, "ph": "X", "name": "<SetupBuildRequest>b__0", "args": {} },
+{ "pid": 54148, "tid": 1, "ts": 1764651813571444, "dur": 568, "ph": "X", "name": "WriteJson", "args": {} },
+{ "pid": 54148, "tid": 494, "ts": 1764651843797734, "dur": 4, "ph": "X", "name": "", "args": {} },
+{ "cat":"", "pid":12345, "tid":0, "ts":0, "ph":"M", "name":"process_name", "args": { "name":"bee_backend" } }
+,{ "pid":12345, "tid":0, "ts":1764651813592531, "dur":2362, "ph":"X", "name": "DriverInitData",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1764651813594901, "dur":120, "ph":"X", "name": "RemoveStaleOutputs",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1764651813595055, "dur":781, "ph":"X", "name": "BuildQueueInit",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1764651813595855, "dur":2522, "ph":"X", "name": "EnqueueRequestedNodes",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1764651813598379, "dur":30192768, "ph":"X", "name": "WaitForBuildFinished", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1764651843791148, "dur":100, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1764651843791250, "dur":223, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1764651843791792, "dur":1724, "ph":"X", "name": "Tundra",  "args": { "detail":"Write AllBuiltNodes" }}
+,{ "pid":12345, "tid":1, "ts":1764651813596072, "dur":3103, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1764651813599175, "dur":5904, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1764651813605086, "dur":410, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1764651813613425, "dur":64673, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/System.ServiceModel.Internals.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764651813678158, "dur":47651, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.UnityWebRequestModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764651813725893, "dur":25958, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.PerformanceReportingModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1764651813751907, "dur":12353, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/sharedassets4.assets" }}
+,{ "pid":12345, "tid":1, "ts":1764651813764610, "dur":19180, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/level3" }}
+,{ "pid":12345, "tid":1, "ts":1764651813783826, "dur":30007255, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1764651813596185, "dur":3102, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1764651813599289, "dur":5695, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1764651813605013, "dur":336, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f1c1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\EmbedRuntime\\mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":2, "ts":1764651813604987, "dur":363, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":2, "ts":1764651813605351, "dur":485, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1764651813608970, "dur":31653, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":2, "ts":1764651813640686, "dur":80181, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll" }}
+,{ "pid":12345, "tid":2, "ts":1764651813720937, "dur":26038, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.StreamingModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1764651813747014, "dur":93, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1764651813747118, "dur":33006, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.AnimationModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1764651813787714, "dur":2680, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/GI/level3/39/392fa6776e3eda1aa409d34603ce11f1.iws.sse" }}
+,{ "pid":12345, "tid":2, "ts":1764651813790464, "dur":30000632, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1764651813595907, "dur":2482, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1764651813598393, "dur":2724, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1764651813601117, "dur":3827, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1764651813604951, "dur":358, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f1c1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\4.0\\web.config" }}
+,{ "pid":12345, "tid":3, "ts":1764651813604944, "dur":365, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/4.0/web.config" }}
+,{ "pid":12345, "tid":3, "ts":1764651813605310, "dur":295, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1764651813607929, "dur":4703, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/4.0/web.config" }}
+,{ "pid":12345, "tid":3, "ts":1764651813612829, "dur":54967, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/System.IO.Compression.FileSystem.dll" }}
+,{ "pid":12345, "tid":3, "ts":1764651813667919, "dur":56982, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.VRModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1764651813724956, "dur":19135, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.PhysicsModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1764651813744146, "dur":31349, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.CoreModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1764651813775578, "dur":10049, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/globalgamemanagers.assets" }}
+,{ "pid":12345, "tid":3, "ts":1764651813785685, "dur":30005611, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1764651813595949, "dur":2456, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1764651813598409, "dur":2440, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1764651813600850, "dur":4232, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1764651813605091, "dur":507, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1764651813607952, "dur":11666, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/System.Security.dll" }}
+,{ "pid":12345, "tid":4, "ts":1764651813619689, "dur":93281, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":4, "ts":1764651813713027, "dur":32366, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.TerrainPhysicsModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1764651813745452, "dur":32924, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.ClusterInputModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1764651813787753, "dur":2809, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/GI/level3/39/392fa6776e3eda1aa409d34603ce11f1.vis" }}
+,{ "pid":12345, "tid":4, "ts":1764651813790638, "dur":30000597, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1764651813596046, "dur":3012, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1764651813599061, "dur":2385, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1764651813601446, "dur":3379, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1764651813604851, "dur":76, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f1c1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\mconfig\\config.xml" }}
+,{ "pid":12345, "tid":5, "ts":1764651813604827, "dur":100, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
+,{ "pid":12345, "tid":5, "ts":1764651813611288, "dur":2994, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
+,{ "pid":12345, "tid":5, "ts":1764651813614377, "dur":51, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1764651813614439, "dur":66541, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/System.Core.dll" }}
+,{ "pid":12345, "tid":5, "ts":1764651813681034, "dur":35792, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1764651813716883, "dur":28928, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.TLSModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1764651813745877, "dur":31207, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.ClothModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1764651813787833, "dur":3346, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/GI/level3/94/945b0cd038803249410f58941d425687.rgb" }}
+,{ "pid":12345, "tid":5, "ts":1764651813791214, "dur":29999891, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1764651813596031, "dur":2914, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1764651813598971, "dur":2417, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1764651813601388, "dur":3430, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1764651813604835, "dur":88, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1764651813604944, "dur":149, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1764651813615731, "dur":727, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/app.info" }}
+,{ "pid":12345, "tid":6, "ts":1764651813616493, "dur":92881, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":6, "ts":1764651813709418, "dur":103, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1764651813709530, "dur":32710, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.TextRenderingModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1764651813742299, "dur":16510, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.DSPGraphModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1764651813758882, "dur":17484, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/sharedassets0.assets.resS" }}
+,{ "pid":12345, "tid":6, "ts":1764651813787811, "dur":3262, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/GI/level3/94/945b0cd038803249410f58941d425687.rsc.sse" }}
+,{ "pid":12345, "tid":6, "ts":1764651813791112, "dur":29999983, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1764651813596307, "dur":3131, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1764651813599438, "dur":5509, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1764651813604950, "dur":350, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/4.0/settings.map" }}
+,{ "pid":12345, "tid":7, "ts":1764651813605300, "dur":325, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1764651813608447, "dur":6154, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/4.0/settings.map" }}
+,{ "pid":12345, "tid":7, "ts":1764651813614734, "dur":58, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1764651813614804, "dur":67072, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/System.Configuration.dll" }}
+,{ "pid":12345, "tid":7, "ts":1764651813681936, "dur":45308, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.UnityTestProtocolModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1764651813727303, "dur":26517, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.LocalizationModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1764651813753907, "dur":25808, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/sharedassets2.assets.resS" }}
+,{ "pid":12345, "tid":7, "ts":1764651813787713, "dur":2582, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/GI/level3/39/392fa6776e3eda1aa409d34603ce11f1.rgb" }}
+,{ "pid":12345, "tid":7, "ts":1764651813790367, "dur":30000874, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1764651813595888, "dur":2495, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1764651813598387, "dur":6426, "ph":"X", "name": "CheckDagSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1764651813604831, "dur":88, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1764651813604944, "dur":378, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\PlayerDataCache\\Win64\\Data\\boot.config" }}
+,{ "pid":12345, "tid":8, "ts":1764651813605346, "dur":82, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\PlayerDataCache\\Win64\\Data\\ScriptingAssemblies.json" }}
+,{ "pid":12345, "tid":8, "ts":1764651813605492, "dur":90, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f1c1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\mono\\Managed\\UnityEngine.ProfilerModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1764651813605649, "dur":511, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\asus\\TheWayBackHome1\\Library\\Bee\\PlayerScriptAssemblies\\Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":8, "ts":1764651813606161, "dur":81, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\asus\\TheWayBackHome1\\Library\\Bee\\PlayerScriptAssemblies\\Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll" }}
+,{ "pid":12345, "tid":8, "ts":1764651813606243, "dur":895, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\asus\\TheWayBackHome1\\Library\\Bee\\PlayerScriptAssemblies\\Unity.RenderPipelines.Core.Runtime.dll" }}
+,{ "pid":12345, "tid":8, "ts":1764651813607139, "dur":848, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\asus\\TheWayBackHome1\\Library\\Bee\\PlayerScriptAssemblies\\Unity.VisualScripting.Core.dll" }}
+,{ "pid":12345, "tid":8, "ts":1764651813607988, "dur":780, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\asus\\TheWayBackHome1\\Library\\Bee\\PlayerScriptAssemblies\\UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":8, "ts":1764651813608769, "dur":741, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\asus\\TheWayBackHome1\\Library\\Bee\\PlayerScriptAssemblies\\Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":8, "ts":1764651813609511, "dur":369, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\asus\\TheWayBackHome1\\Library\\Bee\\PlayerScriptAssemblies\\Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":8, "ts":1764651813609881, "dur":64, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\asus\\TheWayBackHome1\\Library\\Bee\\PlayerScriptAssemblies\\Unity.RenderPipelines.Core.ShaderLibrary.dll" }}
+,{ "pid":12345, "tid":8, "ts":1764651813609945, "dur":761, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\asus\\TheWayBackHome1\\Library\\Bee\\PlayerScriptAssemblies\\Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":8, "ts":1764651813610707, "dur":156, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\asus\\TheWayBackHome1\\Library\\Bee\\PlayerScriptAssemblies\\Unity.VisualScripting.State.dll" }}
+,{ "pid":12345, "tid":8, "ts":1764651813604943, "dur":5993, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"AddBootConfigGUID Library/Bee/artifacts/WinPlayerBuildProgram/boot.config" }}
+,{ "pid":12345, "tid":8, "ts":1764651813612452, "dur":183846, "ph":"X", "name": "AddBootConfigGUID",  "args": { "detail":"Library/Bee/artifacts/WinPlayerBuildProgram/boot.config" }}
+,{ "pid":12345, "tid":8, "ts":1764651813802091, "dur":96, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\boot.config" }}
+,{ "pid":12345, "tid":8, "ts":1764651813802090, "dur":98, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/boot.config" }}
+,{ "pid":12345, "tid":8, "ts":1764651813802201, "dur":984, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/boot.config" }}
+,{ "pid":12345, "tid":8, "ts":1764651813803187, "dur":29988116, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1764651813595931, "dur":2465, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1764651813598399, "dur":2045, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1764651813600445, "dur":4421, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1764651813604866, "dur":64, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/4.5/settings.map" }}
+,{ "pid":12345, "tid":9, "ts":1764651813604931, "dur":437, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1764651813611297, "dur":3686, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/4.5/settings.map" }}
+,{ "pid":12345, "tid":9, "ts":1764651813615082, "dur":54, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1764651813615153, "dur":93008, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/Unity.VisualScripting.State.dll" }}
+,{ "pid":12345, "tid":9, "ts":1764651813708255, "dur":31478, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.TilemapModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1764651813739799, "dur":23683, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.GIModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1764651813763571, "dur":18659, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/level4" }}
+,{ "pid":12345, "tid":9, "ts":1764651813782307, "dur":30008932, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1764651813595943, "dur":2457, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1764651813598404, "dur":2674, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1764651813601078, "dur":3996, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1764651813605094, "dur":307, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1764651813611011, "dur":43471, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/System.Transactions.dll" }}
+,{ "pid":12345, "tid":10, "ts":1764651813654541, "dur":83369, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.dll" }}
+,{ "pid":12345, "tid":10, "ts":1764651813737971, "dur":23039, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.GridModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1764651813761297, "dur":7919, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/ScriptingAssemblies.json" }}
+,{ "pid":12345, "tid":10, "ts":1764651813769300, "dur":15936, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/level1.resS" }}
+,{ "pid":12345, "tid":10, "ts":1764651813785314, "dur":30005867, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1764651813595987, "dur":2635, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1764651813598625, "dur":2653, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1764651813601278, "dur":3550, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1764651813604831, "dur":467, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/config" }}
+,{ "pid":12345, "tid":11, "ts":1764651813605299, "dur":353, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1764651813608616, "dur":5089, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/config" }}
+,{ "pid":12345, "tid":11, "ts":1764651813613818, "dur":65, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1764651813613897, "dur":88348, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/System.Data.dll" }}
+,{ "pid":12345, "tid":11, "ts":1764651813702312, "dur":25776, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.UnityAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1764651813728145, "dur":36350, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.InputModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1764651813764598, "dur":19318, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/level3.resS" }}
+,{ "pid":12345, "tid":11, "ts":1764651813784041, "dur":30007127, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1764651813596060, "dur":3018, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1764651813599080, "dur":5899, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1764651813604982, "dur":323, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":12, "ts":1764651813605306, "dur":541, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1764651813612153, "dur":2458, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":12, "ts":1764651813614868, "dur":101491, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/Mono.Security.dll" }}
+,{ "pid":12345, "tid":12, "ts":1764651813716455, "dur":22737, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.TerrainModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1764651813739260, "dur":22861, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.GameCenterModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1764651813762220, "dur":16108, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/resources.assets" }}
+,{ "pid":12345, "tid":12, "ts":1764651813787826, "dur":3039, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/GI/level3/94/945b0cd038803249410f58941d425687.caw" }}
+,{ "pid":12345, "tid":12, "ts":1764651813790936, "dur":30000293, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1764651813595970, "dur":2568, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1764651813598540, "dur":2419, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1764651813600959, "dur":3899, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1764651813604890, "dur":151, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f1c1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\4.5\\web.config" }}
+,{ "pid":12345, "tid":13, "ts":1764651813604862, "dur":179, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/4.5/web.config" }}
+,{ "pid":12345, "tid":13, "ts":1764651813605042, "dur":280, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1764651813610091, "dur":3368, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/4.5/web.config" }}
+,{ "pid":12345, "tid":13, "ts":1764651813613580, "dur":59153, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/System.Drawing.dll" }}
+,{ "pid":12345, "tid":13, "ts":1764651813672805, "dur":53819, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll" }}
+,{ "pid":12345, "tid":13, "ts":1764651813726685, "dur":25669, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.NVIDIAModule.dll" }}
+,{ "pid":12345, "tid":13, "ts":1764651813752416, "dur":5285, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/sharedassets3.assets.resS" }}
+,{ "pid":12345, "tid":13, "ts":1764651813757779, "dur":3614, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/sharedassets1.assets" }}
+,{ "pid":12345, "tid":13, "ts":1764651813761713, "dur":3224, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Resources/unity_builtin_extra" }}
+,{ "pid":12345, "tid":13, "ts":1764651813765026, "dur":19264, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/level2" }}
+,{ "pid":12345, "tid":13, "ts":1764651813784331, "dur":30006902, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1764651813596007, "dur":2801, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1764651813598810, "dur":2578, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1764651813601388, "dur":3434, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1764651813604850, "dur":448, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f1c1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":14, "ts":1764651813604824, "dur":475, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/asus/Desktop/The Way Back Home/UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":14, "ts":1764651813605299, "dur":55, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1764651813607937, "dur":28706, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":14, "ts":1764651813636705, "dur":80577, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/Unity.VisualScripting.Core.dll" }}
+,{ "pid":12345, "tid":14, "ts":1764651813717336, "dur":28870, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.SubsystemsModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1764651813746268, "dur":32693, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.AudioModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1764651813787698, "dur":3179, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/GI/level3/39/392fa6776e3eda1aa409d34603ce11f1.rsc.sse" }}
+,{ "pid":12345, "tid":14, "ts":1764651813790943, "dur":30000261, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1764651813596169, "dur":3029, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1764651813599198, "dur":5875, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1764651813605092, "dur":426, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1764651813615239, "dur":89979, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/System.Xml.Linq.dll" }}
+,{ "pid":12345, "tid":15, "ts":1764651813705294, "dur":30150, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.UmbraModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1764651813735512, "dur":22951, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.ImageConversionModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1764651813758598, "dur":19041, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/sharedassets0.resource" }}
+,{ "pid":12345, "tid":15, "ts":1764651813787822, "dur":3353, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/GI/level3/94/945b0cd038803249410f58941d425687.ecm" }}
+,{ "pid":12345, "tid":15, "ts":1764651813791212, "dur":29999871, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1764651813596199, "dur":3115, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1764651813599314, "dur":5638, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1764651813605007, "dur":342, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f1c1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\4.0\\machine.config" }}
+,{ "pid":12345, "tid":16, "ts":1764651813604955, "dur":395, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/4.0/machine.config" }}
+,{ "pid":12345, "tid":16, "ts":1764651813605350, "dur":475, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1764651813608387, "dur":6234, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/4.0/machine.config" }}
+,{ "pid":12345, "tid":16, "ts":1764651813614859, "dur":75052, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/System.ComponentModel.Composition.dll" }}
+,{ "pid":12345, "tid":16, "ts":1764651813689969, "dur":30200, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.UnityCurlModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1764651813720225, "dur":26372, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.SubstanceModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1764651813746664, "dur":33965, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.AssetBundleModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1764651813787747, "dur":2538, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/GI/level3/39/392fa6776e3eda1aa409d34603ce11f1.ecm" }}
+,{ "pid":12345, "tid":16, "ts":1764651813790358, "dur":30000823, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1764651813596210, "dur":3184, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1764651813599395, "dur":5676, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1764651813605096, "dur":415, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1764651813614419, "dur":88700, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/System.Xml.dll" }}
+,{ "pid":12345, "tid":17, "ts":1764651813703181, "dur":34104, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll" }}
+,{ "pid":12345, "tid":17, "ts":1764651813737341, "dur":24229, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.HotReloadModule.dll" }}
+,{ "pid":12345, "tid":17, "ts":1764651813761731, "dur":15687, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/resources.assets.resS" }}
+,{ "pid":12345, "tid":17, "ts":1764651813787813, "dur":3408, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/GI/level3/94/945b0cd038803249410f58941d425687.iws.sse" }}
+,{ "pid":12345, "tid":17, "ts":1764651813791260, "dur":29999856, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1764651813596258, "dur":3166, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1764651813599424, "dur":5544, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1764651813604971, "dur":337, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/2.0/settings.map" }}
+,{ "pid":12345, "tid":18, "ts":1764651813605309, "dur":404, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1764651813611289, "dur":4083, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/2.0/settings.map" }}
+,{ "pid":12345, "tid":18, "ts":1764651813615500, "dur":97024, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":18, "ts":1764651813744906, "dur":86, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1764651813712605, "dur":32393, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll" }}
+,{ "pid":12345, "tid":18, "ts":1764651813745083, "dur":31061, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.ClusterRendererModule.dll" }}
+,{ "pid":12345, "tid":18, "ts":1764651813776224, "dur":9205, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/globalgamemanagers" }}
+,{ "pid":12345, "tid":18, "ts":1764651813785467, "dur":30005729, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1764651813596225, "dur":3186, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1764651813599411, "dur":5515, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1764651813604980, "dur":337, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f1c1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\4.5\\machine.config" }}
+,{ "pid":12345, "tid":19, "ts":1764651813604930, "dur":388, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/4.5/machine.config" }}
+,{ "pid":12345, "tid":19, "ts":1764651813605318, "dur":420, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1764651813611291, "dur":3669, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/4.5/machine.config" }}
+,{ "pid":12345, "tid":19, "ts":1764651813615074, "dur":54, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1764651813615147, "dur":90477, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/Unity.VisualScripting.Antlr3.Runtime.dll" }}
+,{ "pid":12345, "tid":19, "ts":1764651813705679, "dur":29231, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.UIModule.dll" }}
+,{ "pid":12345, "tid":19, "ts":1764651813734988, "dur":20469, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.InputLegacyModule.dll" }}
+,{ "pid":12345, "tid":19, "ts":1764651813755544, "dur":26678, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/sharedassets1.resource" }}
+,{ "pid":12345, "tid":19, "ts":1764651813782298, "dur":30008893, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1764651813596243, "dur":3175, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1764651813599418, "dur":5647, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1764651813605074, "dur":417, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1764651813611965, "dur":54180, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/System.dll" }}
+,{ "pid":12345, "tid":20, "ts":1764651813666223, "dur":57164, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.VideoModule.dll" }}
+,{ "pid":12345, "tid":20, "ts":1764651813723482, "dur":26353, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll" }}
+,{ "pid":12345, "tid":20, "ts":1764651813749878, "dur":54, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f1c1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\UnityPlayer.dll" }}
+,{ "pid":12345, "tid":20, "ts":1764651813749877, "dur":55, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/asus/Desktop/The Way Back Home/UnityPlayer.dll" }}
+,{ "pid":12345, "tid":20, "ts":1764651813749954, "dur":30040816, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/UnityPlayer.dll" }}
+,{ "pid":12345, "tid":21, "ts":1764651813596286, "dur":3145, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":21, "ts":1764651813599431, "dur":5633, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":21, "ts":1764651813605074, "dur":308, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":21, "ts":1764651813610354, "dur":54582, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/mscorlib.dll" }}
+,{ "pid":12345, "tid":21, "ts":1764651813665004, "dur":57396, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.WindModule.dll" }}
+,{ "pid":12345, "tid":21, "ts":1764651813722474, "dur":26244, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.SharedInternalsModule.dll" }}
+,{ "pid":12345, "tid":21, "ts":1764651813748788, "dur":67938, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.AIModule.dll" }}
+,{ "pid":12345, "tid":21, "ts":1764651813816760, "dur":29974487, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":22, "ts":1764651813596415, "dur":3035, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":22, "ts":1764651813599451, "dur":5606, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":22, "ts":1764651813605057, "dur":246, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Resources/unity default resources" }}
+,{ "pid":12345, "tid":22, "ts":1764651813605303, "dur":306, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":22, "ts":1764651813607305, "dur":3169, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Resources/unity default resources" }}
+,{ "pid":12345, "tid":22, "ts":1764651813610589, "dur":44806, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/System.Runtime.Serialization.dll" }}
+,{ "pid":12345, "tid":22, "ts":1764651813655465, "dur":66384, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.XRModule.dll" }}
+,{ "pid":12345, "tid":22, "ts":1764651813721907, "dur":25968, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.SpriteMaskModule.dll" }}
+,{ "pid":12345, "tid":22, "ts":1764651813747924, "dur":34557, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.AccessibilityModule.dll" }}
+,{ "pid":12345, "tid":22, "ts":1764651813782526, "dur":30008582, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":23, "ts":1764651813596395, "dur":3053, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":23, "ts":1764651813599448, "dur":5600, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":23, "ts":1764651813605060, "dur":261, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Temp\\StagingArea\\WindowsPlayer.exe" }}
+,{ "pid":12345, "tid":23, "ts":1764651813605048, "dur":273, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1.exe" }}
+,{ "pid":12345, "tid":23, "ts":1764651813605322, "dur":57, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":23, "ts":1764651813609633, "dur":30451, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1.exe" }}
+,{ "pid":12345, "tid":23, "ts":1764651813640144, "dur":81142, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/Unity.RenderPipelines.Core.Runtime.dll" }}
+,{ "pid":12345, "tid":23, "ts":1764651813721366, "dur":26051, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.SpriteShapeModule.dll" }}
+,{ "pid":12345, "tid":23, "ts":1764651813747477, "dur":34182, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.AndroidJNIModule.dll" }}
+,{ "pid":12345, "tid":23, "ts":1764651813787834, "dur":2795, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/GI/level3/39/392fa6776e3eda1aa409d34603ce11f1.caw" }}
+,{ "pid":12345, "tid":23, "ts":1764651813790685, "dur":30000394, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":24, "ts":1764651813596492, "dur":2984, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":24, "ts":1764651813599476, "dur":5456, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":24, "ts":1764651813604935, "dur":367, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":24, "ts":1764651813605303, "dur":420, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":24, "ts":1764651813609332, "dur":2629, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":24, "ts":1764651813612099, "dur":448, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":24, "ts":1764651813612558, "dur":54709, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/System.IO.Compression.dll" }}
+,{ "pid":12345, "tid":24, "ts":1764651813667325, "dur":56433, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.VehiclesModule.dll" }}
+,{ "pid":12345, "tid":24, "ts":1764651813723795, "dur":94, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":24, "ts":1764651813723899, "dur":26775, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.PropertiesModule.dll" }}
+,{ "pid":12345, "tid":24, "ts":1764651813750720, "dur":49641, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/sharedassets4.assets.resS" }}
+,{ "pid":12345, "tid":24, "ts":1764651813800403, "dur":29990674, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":25, "ts":1764651813596430, "dur":3031, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":25, "ts":1764651813599461, "dur":5477, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":25, "ts":1764651813604941, "dur":375, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":25, "ts":1764651813605317, "dur":376, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":25, "ts":1764651813612514, "dur":2312, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":25, "ts":1764651813614971, "dur":86319, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/netstandard.dll" }}
+,{ "pid":12345, "tid":25, "ts":1764651813701348, "dur":26382, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.UnityConnectModule.dll" }}
+,{ "pid":12345, "tid":25, "ts":1764651813727811, "dur":26822, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.JSONSerializeModule.dll" }}
+,{ "pid":12345, "tid":25, "ts":1764651813754707, "dur":30580, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/sharedassets2.assets" }}
+,{ "pid":12345, "tid":25, "ts":1764651813785361, "dur":30005747, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":26, "ts":1764651813596510, "dur":2975, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":26, "ts":1764651813599486, "dur":5495, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":26, "ts":1764651813604988, "dur":295, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f1c1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\EmbedRuntime\\MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":26, "ts":1764651813604982, "dur":302, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":26, "ts":1764651813605285, "dur":316, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":26, "ts":1764651813608830, "dur":36811, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":26, "ts":1764651813645698, "dur":95512, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":26, "ts":1764651813741288, "dur":33092, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.DirectorModule.dll" }}
+,{ "pid":12345, "tid":26, "ts":1764651813774432, "dur":11699, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/level0" }}
+,{ "pid":12345, "tid":26, "ts":1764651813786193, "dur":30004905, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":27, "ts":1764651813596461, "dur":3002, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":27, "ts":1764651813599464, "dur":5493, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":27, "ts":1764651813604960, "dur":357, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":27, "ts":1764651813605318, "dur":489, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":27, "ts":1764651813608366, "dur":5452, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":27, "ts":1764651813613896, "dur":152, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":27, "ts":1764651813614067, "dur":65312, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/System.Data.DataSetExtensions.dll" }}
+,{ "pid":12345, "tid":27, "ts":1764651813679458, "dur":46758, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll" }}
+,{ "pid":12345, "tid":27, "ts":1764651813726272, "dur":26966, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.ParticleSystemModule.dll" }}
+,{ "pid":12345, "tid":27, "ts":1764651813753323, "dur":8934, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/sharedassets3.assets" }}
+,{ "pid":12345, "tid":27, "ts":1764651813762338, "dur":13816, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/level4.resS" }}
+,{ "pid":12345, "tid":27, "ts":1764651813787834, "dur":2894, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/GI/level3/94/945b0cd038803249410f58941d425687.vis" }}
+,{ "pid":12345, "tid":27, "ts":1764651813790782, "dur":30000500, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":28, "ts":1764651813596470, "dur":3003, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":28, "ts":1764651813599473, "dur":5498, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":28, "ts":1764651813605011, "dur":301, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f1c1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\2.0\\machine.config" }}
+,{ "pid":12345, "tid":28, "ts":1764651813604972, "dur":341, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/2.0/machine.config" }}
+,{ "pid":12345, "tid":28, "ts":1764651813605313, "dur":520, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":28, "ts":1764651813608839, "dur":3150, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/2.0/machine.config" }}
+,{ "pid":12345, "tid":28, "ts":1764651813612076, "dur":473, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":28, "ts":1764651813612560, "dur":58184, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/System.Net.Http.dll" }}
+,{ "pid":12345, "tid":28, "ts":1764651813670823, "dur":53426, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.VFXModule.dll" }}
+,{ "pid":12345, "tid":28, "ts":1764651813724318, "dur":25989, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.ProfilerModule.dll" }}
+,{ "pid":12345, "tid":28, "ts":1764651813750350, "dur":1528, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/sharedassets4.resource" }}
+,{ "pid":12345, "tid":28, "ts":1764651813751980, "dur":9312, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/sharedassets3.resource" }}
+,{ "pid":12345, "tid":28, "ts":1764651813761468, "dur":8739, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/RuntimeInitializeOnLoads.json" }}
+,{ "pid":12345, "tid":28, "ts":1764651813770290, "dur":14983, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/level1" }}
+,{ "pid":12345, "tid":28, "ts":1764651813785313, "dur":30005932, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":29, "ts":1764651813596524, "dur":2965, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":29, "ts":1764651813599489, "dur":5471, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":29, "ts":1764651813604960, "dur":82, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":29, "ts":1764651813605042, "dur":315, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":29, "ts":1764651813609532, "dur":3625, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":29, "ts":1764651813613194, "dur":65, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":29, "ts":1764651813613274, "dur":59028, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/System.EnterpriseServices.dll" }}
+,{ "pid":12345, "tid":29, "ts":1764651813672356, "dur":52974, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll" }}
+,{ "pid":12345, "tid":29, "ts":1764651813725385, "dur":19082, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.Physics2DModule.dll" }}
+,{ "pid":12345, "tid":29, "ts":1764651813744538, "dur":30030701, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.ContentLoadModule.dll" }}
+,{ "pid":12345, "tid":29, "ts":1764651843775293, "dur":15975, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":30, "ts":1764651813596585, "dur":2925, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":30, "ts":1764651813599510, "dur":5453, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":30, "ts":1764651813605007, "dur":307, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f1c1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\2.0\\web.config" }}
+,{ "pid":12345, "tid":30, "ts":1764651813604966, "dur":349, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/2.0/web.config" }}
+,{ "pid":12345, "tid":30, "ts":1764651813605315, "dur":382, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":30, "ts":1764651813611108, "dur":4225, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/2.0/web.config" }}
+,{ "pid":12345, "tid":30, "ts":1764651813615411, "dur":92338, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":30, "ts":1764651813707808, "dur":28595, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.UIElementsModule.dll" }}
+,{ "pid":12345, "tid":30, "ts":1764651813736498, "dur":22970, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.IMGUIModule.dll" }}
+,{ "pid":12345, "tid":30, "ts":1764651813759518, "dur":22145, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/sharedassets0.assets" }}
+,{ "pid":12345, "tid":30, "ts":1764651813781781, "dur":30009364, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":31, "ts":1764651813596539, "dur":2959, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":31, "ts":1764651813599498, "dur":5355, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":31, "ts":1764651813604856, "dur":174, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/browscap.ini" }}
+,{ "pid":12345, "tid":31, "ts":1764651813605030, "dur":309, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":31, "ts":1764651813607601, "dur":4149, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/browscap.ini" }}
+,{ "pid":12345, "tid":31, "ts":1764651813611935, "dur":53786, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/System.Numerics.dll" }}
+,{ "pid":12345, "tid":31, "ts":1764651813665791, "dur":56962, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.VirtualTexturingModule.dll" }}
+,{ "pid":12345, "tid":31, "ts":1764651813722826, "dur":25434, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.ScreenCaptureModule.dll" }}
+,{ "pid":12345, "tid":31, "ts":1764651813748317, "dur":34667, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.ARModule.dll" }}
+,{ "pid":12345, "tid":31, "ts":1764651813783041, "dur":30008059, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":32, "ts":1764651813596559, "dur":2942, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":32, "ts":1764651813599501, "dur":5473, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":32, "ts":1764651813604977, "dur":340, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":32, "ts":1764651813605318, "dur":491, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":32, "ts":1764651813609491, "dur":5867, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":32, "ts":1764651813615475, "dur":95622, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/Unity.RenderPipelines.Core.ShaderLibrary.dll" }}
+,{ "pid":12345, "tid":32, "ts":1764651813711166, "dur":32187, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll" }}
+,{ "pid":12345, "tid":32, "ts":1764651813743405, "dur":31548, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/Managed/UnityEngine.CrashReportingModule.dll" }}
+,{ "pid":12345, "tid":32, "ts":1764651813775013, "dur":11107, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/asus/Desktop/The Way Back Home/TheWayBackHome1_Data/globalgamemanagers.assets.resS" }}
+,{ "pid":12345, "tid":32, "ts":1764651813786184, "dur":30004918, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1764651843795564, "dur":848, "ph":"X", "name": "ProfilerWriteOutput" }
+,{ "pid": 54148, "tid": 494, "ts": 1764651843797783, "dur": 678, "ph": "X", "name": "Wait for external events", "args": {"First to finish": "backend1.traceevents"} },
+{ "pid": 54148, "tid": 494, "ts": 1764651843798524, "dur": 543, "ph": "X", "name": "backend1.traceevents", "args": {} },
+{ "pid": 54148, "tid": 494, "ts": 1764651843797033, "dur": 2055, "ph": "X", "name": "Write chrome-trace events", "args": {} },
